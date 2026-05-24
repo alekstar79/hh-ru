@@ -26,36 +26,36 @@ const Layout: React.FC = () => {
           </Link>
 
           <nav className="flex items-center space-x-2 md:space-x-4">
-            <Link 
-              to="/" 
-              className="px-4 py-2 rounded-xl text-slate-900 hover:text-primary hover:bg-primary/5 transition-all flex items-center gap-2 font-black text-sm"
+            <Link
+              to="/"
+              className="group px-4 py-2 rounded-xl text-slate-900 hover:text-primary hover:bg-primary/5 transition-all flex items-center gap-2 font-black text-sm"
             >
-              <Search className="w-5 h-5 stroke-[3px] text-slate-900" />
+              <Search className="w-5 h-5 stroke-[3px] text-current" />
               <span className="hidden sm:inline">Поиск</span>
             </Link>
-            
+
             {user ? (
               <>
-                <Link 
-                  to="/profile" 
-                  className="px-4 py-2 rounded-xl text-slate-900 hover:text-primary hover:bg-primary/5 transition-all flex items-center gap-2 font-black text-sm"
+                <Link
+                  to="/profile"
+                  className="group px-4 py-2 rounded-xl text-slate-900 hover:text-primary hover:bg-primary/5 transition-all flex items-center gap-2 font-black text-sm"
                 >
-                  <Star className="w-5 h-5 stroke-[3px] text-slate-900" />
+                  <Star className="w-5 h-5 stroke-[3px] text-current" />
                   <span className="hidden sm:inline">Рекомендации</span>
                 </Link>
-                <Link 
-                  to="/favorites" 
-                  className="px-4 py-2 rounded-xl text-slate-900 hover:text-primary hover:bg-primary/5 transition-all flex items-center gap-2 font-black text-sm"
+                <Link
+                  to="/favorites"
+                  className="group px-4 py-2 rounded-xl text-slate-900 hover:text-primary hover:bg-primary/5 transition-all flex items-center gap-2 font-black text-sm"
                 >
-                  <Heart className="w-5 h-5 stroke-[3px] text-slate-900" />
+                  <Heart className="w-5 h-5 stroke-[3px] text-current" />
                   <span className="hidden sm:inline">Избранное</span>
                 </Link>
                 <div className="h-8 w-px bg-slate-300 mx-1 hidden sm:block"></div>
-                <Link 
-                  to="/profile" 
-                  className="px-4 py-2 rounded-xl text-slate-900 hover:text-primary hover:bg-primary/5 transition-all flex items-center gap-2 font-black text-sm bg-slate-100 sm:bg-transparent"
+                <Link
+                  to="/profile"
+                  className="group px-4 py-2 rounded-xl text-slate-900 hover:text-primary hover:bg-primary/5 transition-all flex items-center gap-2 font-black text-sm bg-slate-100 sm:bg-transparent"
                 >
-                  <User className="w-5 h-5 stroke-[3px] text-slate-900" />
+                  <User className="w-5 h-5 stroke-[3px] text-current" />
                   <span className="hidden sm:inline">{user.name.split(' ')[0]}</span>
                 </Link>
                 <button
@@ -82,7 +82,7 @@ const Layout: React.FC = () => {
 
       <footer className="bg-white border-t py-8">
         <div className="container mx-auto px-4 text-center text-gray-500">
-          <p>© 2026 HH.ru Clone project. Все права защищены.</p>
+          <p>© 2026 HH.ru Все права защищены.</p>
         </div>
       </footer>
     </div>

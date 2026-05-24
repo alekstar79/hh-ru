@@ -150,12 +150,12 @@ export const updateResume = async (req: any, res: Response, next: NextFunction) 
 export const syncResume = async (req: any, res: Response, next: NextFunction) => {
   try {
     const user = await User.findById(req.user._id);
-    if (!user || !user.hhAccessToken?.token) {
+    if (!user || !user.hhAccessToken) {
       res.status(401).json({ message: 'HH.ru account not linked' });
       return;
     }
 
-    const resumesData = await HHService.getUserResumes(user.hhAccessToken.token);
+    const resumesData = await HHService.getUserResumes(user.hhAccessToken);
     const mainResume = resumesData.items?.[0]; // Take the first resume as primary
 
     if (mainResume) {

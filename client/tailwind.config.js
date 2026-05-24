@@ -8,8 +8,8 @@ export default {
     extend: {
       colors: {
         primary: {
-          DEFAULT: '#ff0032', // HH.ru red
-          dark: '#e6002d',
+          DEFAULT: '#e6002d', // HH.ru red with AA contrast for white text
+          dark: '#c80028',
         },
         secondary: {
           DEFAULT: '#2c3e50',

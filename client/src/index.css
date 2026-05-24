@@ -1,5 +1,12 @@
 @import "tailwindcss";
 
+@theme {
+  --color-primary: #e6002d;
+  --color-primary-dark: #c80028;
+  --color-secondary: #2c3e50;
+  --color-secondary-light: #34495e;
+}
+
 :root {
   font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
   line-height: 1.5;
